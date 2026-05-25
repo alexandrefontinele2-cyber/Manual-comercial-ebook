@@ -1,0 +1,57 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Playfair Display", Georgia, serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+
+  /* Custom Fontenelle Academy Colors */
+  --color-brand-primary: #5F6F7F;      /* Azul acinzentado */
+  --color-brand-secondary: #44515E;    /* Azul profundo elegante */
+  --color-brand-gold: #D6B36A;         /* Dourado champanhe */
+  --color-brand-bg: #F7F4EE;           /* Off-white quente */
+  --color-brand-text: #2E3740;         /* Grafite azulado */
+  --color-brand-text-light: #5F6F7F;   /* Cinza médio corporativo */
+}
+
+/* Custom modern book-like animation and typography classes */
+.fontenelle-gradient {
+  background: linear-gradient(135deg, var(--color-brand-secondary) 0%, #1c242c 100%);
+}
+
+.fontenelle-gold-glow {
+  box-shadow: 0 4px 20px -2px rgba(214, 179, 106, 0.25);
+}
+
+.glass-panel {
+  background: rgba(247, 244, 238, 0.85);
+  backdrop-filter: blur(8px);
+  border: 1px solid rgba(95, 111, 127, 0.1);
+}
+
+/* Elegant scrollbar styling */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--color-brand-bg);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--color-brand-primary);
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-brand-secondary);
+}
+
+/* Hide arrow from standard input fields */
+input::-webkit-outer-spin-button,
+input::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}

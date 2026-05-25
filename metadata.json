@@ -1,0 +1,6 @@
+{
+  "name": "Fontenelle Academy - E-Book & Playbook",
+  "description": "E-book interativo com script comercial de WhatsApp completo para clínicas de estética premium, manual de vendas e simulador de conversão de alto impacto.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
